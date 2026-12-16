@@ -18,7 +18,7 @@ Same Brain Size: Every team uses the same small-sized AI so the best training an
 3. Picking Your Robot
 
 Choose a Preset: Pick one official fighter style before the match (like Heavy, Balanced, or Fast).
-No Changing Stats: You cannot edit the game to make your bot stronger, faster, or harder to hit.
+No Changing Stats: You cannot edit the game to make your bot stronger, faster, or harder to hit. But training your bot in certain areas makes it stronger in that area. for example, training speed or punch strength.
 
 
 4. Training Your Bot
