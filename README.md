@@ -25,7 +25,6 @@ No Changing Stats: You cannot edit the game to make your bot stronger, faster, o
 
 Train Fast in Private: You can turn off the graphics while your bot practices so it can fight thousands of rounds quickly on your computer.
 
-Pick Your Own Rewards: You decide what points your bot gets while practicing (for example: extra points for combos, dodging, or saving energy).
 
 Save Your Best Version: Save backups as your bot learns, then turn in your favorite version for the official match.
 
